@@ -43,7 +43,7 @@ This project demonstrates backend API development, data processing, and cloud in
 
       ***Check FastAPI***
       ```bash
-      curl http://localhost:8000/status
+      curl http://localhost:8000/api/status/status
       ```
       Should return: {"status":"running","timestamp":"..."}
 
