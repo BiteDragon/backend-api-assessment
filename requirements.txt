@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+pydantic
+pydantic-settings
+elasticsearch
+boto3
+redis
+pandas
+pyarrow
+python-multipart
+pydantic[email]

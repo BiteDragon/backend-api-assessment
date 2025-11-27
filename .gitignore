@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+__init__.py
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+
+
+# Data files initially we are pussing the processed data
+# data/processed_output.csv
+# data/processed_output.parquet
+
+# Environment
+.env
+.env.local
+
+# Docker
+*.log
